@@ -2,7 +2,7 @@
 
 知能の未知なる領域を地図にする。JEPA、Successor Representation、Active Inferenceの3巻から、表現・予測・行動・記憶・推論と統合・学習と適応・身体・集合と創発をたどる、Research Landscapeシリーズのハブです。
 
-**v1.0.0 Alpha GitHub Pages配信前** · 調査基準日 2026-12-08 JST · 最終編集日 2026-12-09 JST · 初回公開日 確定待ち
+**[Beyond LLMs v1.0.0 Alpha](https://aokikenichi.github.io/beyond-llms/)** · 初回公開日 2026-12-10 JST · 調査基準日 2026-12-08 JST · 最終編集日 2026-12-09 JST
 
 8領域、24テーマ、25接続、51文献。公開済み3巻・制作中0件・候補21件。
 
@@ -64,4 +64,4 @@ python3 tests/test_browser.py --screenshots validation/screenshots --preview val
 - [公開判定](RELEASE_READINESS.md) · [リリースノート](RELEASE_NOTES.md) · [公開チェックリスト](PUBLICATION_CHECKLIST.md)
 - [運用](MAINTENANCE_GUIDE.md) · [既存サイトからの導線案](CROSS_SITE_LINK_PLAN.md)
 
-リポジトリ登録用のファイルは `sha256sum -c SHA256SUMS` で照合できます。macOSでは `shasum -a 256 -c SHA256SUMS` を使用できます。Pagesの予定URLは [Beyond LLMs](https://aokikenichi.github.io/beyond-llms/) です。オーナーがコミットSHA・URL・公開予定日を承認した後、GitHub Actionsでデプロイします。
+リポジトリ登録用のファイルは `sha256sum -c SHA256SUMS` で照合できます。macOSでは `shasum -a 256 -c SHA256SUMS` を使用できます。初回公開のコミット、Actions実行、本番確認は [PUBLICATION_REPORT.md](PUBLICATION_REPORT.md) に記録しています。以後の更新も、オーナーが完全なコミットSHA・URL・日付を承認した後、GitHub Actionsでデプロイします。

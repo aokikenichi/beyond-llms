@@ -1,0 +1,28 @@
+Beyond LLMs v1.0.0 Alpha — production verification, 2026-12-10 JST
+Repository: https://github.com/aokikenichi/beyond-llms
+Source commit: 6469278cfe57ddac4b3019e310c9106a1c14c3a8
+Source tree: bc321b4131e9683c689ac9f0d95d60a14d34039c
+Release tag: v1.0.0-alpha
+Production URL: https://aokikenichi.github.io/beyond-llms/
+Actions run: 48330901235 (workflow_dispatch, main, success)
+Build job: 148398837729 (checkout, exact SHA, catalogue/CSV validation, reproducible candidate, tests, Chromium, approved production metadata, artifact upload)
+Deploy job: 148399464055 (configure-pages, deploy-pages)
+Pages artifact: github-pages / 16298231828 / 276537 bytes
+GitHub artifact digest: sha256:be4bddfaf518c15bba6286e6bde76983e9a99baa7edb3a1e38b7da08402653c5
+Artifact created: 2026-12-09T15:01:37Z (2026-12-10 00:01:37 JST)
+PASS HTTPS navigation, page title, styled layout, SVG images, application render and editorial JSON.
+PASS Canonical and og:url equal production URL; no robots noindex; OG image loads at 1200x630.
+PASS Sitemap contains production URL and lastmod 2026-12-09; a missing path renders the branded 404 with a home link.
+PASS Display: v1.0.0 Alpha; cutoff 2026-12-08; last edit 2026-12-09; first publication 2026-12-10 JST.
+PASS Overview: 24 topics, 8 groups, 8 default visible edges and 51 references; 25 catalogue relations.
+PASS JEPA selection, relation E2, Dayan 1993 source card and visible DOI; related mode yields 5 nodes.
+PASS Full-width Japanese search input yields 1 topic; list yields 1 result; JEPA list selection works.
+PASS D04 filter yields 8 topics; clearing restores 24; E3 filter shows 4 edges.
+PASS Zoom, keyboard pan and reset change and restore SVG viewBox.
+PASS English UI, selected topic and related mode restored from the shared URL after reload.
+PASS No browser console errors recorded on the tested main app tab.
+PASS 390x844 responsive viewport: document width 390, scroll width 390, region zoom and list selection.
+PASS Production links navigate to Vol.01 JEPA, Vol.02 Successor Representation and Vol.03 Active Inference.
+PASS GitHub release is labeled Pre-release and its tag resolves to the deployed source commit.
+NOT MEASURED Raw numeric production HTTP status and byte hashes of every CDN-served response.
+NOT VERIFIED Physical mobile devices, Safari on Apple hardware, multi-touch and assistive technologies.

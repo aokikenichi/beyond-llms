@@ -22,3 +22,5 @@
 Alpha表記はレビュー・検証条件と合わせて検討する。調査基準日は収録対象の時間範囲、確認日は資料を見た日、最終更新日は当該版の改訂日。公開日は同じリリースを再配信する場合も初回の値を保持する。
 
 公開したGitコミット・タグ、承認入力、Actionsの実行URL、配布チェックサム・本番確認結果を保存する。以前の配布物が必要な場合は承認済みタグの正本から再生成し、復元コミットで現在のPages設定を踏襲する。[公開・切り戻し手順](DEPLOYMENT_GUIDE.md)
+
+初回公開の実行IDとGitHubのartifact digestは [PUBLICATION_REPORT.md](PUBLICATION_REPORT.md) を参照。期間付きartifactの失効後は、承認済みタグを作業用の場所に展開し、同じ公開URLと初回公開日を指定して `site/` を再生成できる。再生成したファイルは[初回配布の再生成目録](validation/production/2026-12-10-site.SHA256SUMS)と照合する。

@@ -1,6 +1,6 @@
 # Beyond LLMs · GitHub Pages公開と切り戻し
 
-候補の公開判定、ユーザー承認項目、ライセンス案は [RELEASE_READINESS.md](RELEASE_READINESS.md)。2026-12-09 JST時点の候補は登録・公開前。公開後の各結果は [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md) で記録する。
+初回公開は2026-12-10 JST。公開したタグ、Actions実行、本番確認の記録は [PUBLICATION_REPORT.md](PUBLICATION_REPORT.md)、確認項目は [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md)。
 
 ## 承認済みの版を登録する
 
@@ -32,7 +32,7 @@ gh run list --repo aokikenichi/beyond-llms --workflow pages.yml --limit 4
 gh run watch "$BEYOND_LLMS_ACTIONS_RUN_ID" --repo aokikenichi/beyond-llms --exit-status
 ```
 
-公開日は明示した予定日で生成し、実際のPages公開をJSTで記録する。日付をまたいで差が生じた場合は実日付で再ビルド・再配信する。後続の修正や再配信では初回公開日を維持する。
+初回公開で承認した日付が未来の場合、そのJST日付に入ってから手動実行する。実際のPages公開日をJSTで記録し、日付をまたいで差が生じた場合は実日付で再ビルド・再配信する。後続の修正や再配信では初回公開日を維持する。
 
 `content/editorial.json` の `researchDate` は調査対象の基準日、`updatedOn` は最終編集日。デプロイ時の `publication_date` は配布用の `publicationDate` に設定する。公開日が後日でも `updatedOn` を保持し、sitemapの `lastmod` に使う。登録用の `site/` と単体HTMLには未確定の公開日と `noindex` を保持する。
 
