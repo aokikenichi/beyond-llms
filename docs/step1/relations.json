@@ -1,0 +1,402 @@
+[
+  {
+    "relation_id": "L-JEPA-SR",
+    "source_id": "T-JEPA",
+    "target_id": "T-SR",
+    "relation_type": "R04",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "Both shape representations with prediction. JEPA predicts target embeddings, while SR encodes discounted visitation under a policy.",
+    "description_ja": "どちらも追加の予測課題を表現に反映する。JEPAは対象埋め込み、SRは方策下の割引訪問分布を扱う。",
+    "reference_ids": [
+      "P-IJEPA23",
+      "P-VJEPA2-25",
+      "P-DAYAN93"
+    ],
+    "limitations_ja": "I-JEPAのマスク予測には時系列遷移が不要。目的関数の同値性は示されていない。",
+    "limitations_en": "Masked image prediction in I-JEPA requires no temporal transition. The objectives have no established equivalence.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-JEPA-AIF",
+    "source_id": "T-JEPA",
+    "target_id": "T-AIF",
+    "relation_type": "R08",
+    "directed": false,
+    "evidence_level": "E3",
+    "description_en": "Test whether JEPA embeddings can provide observations for a calibrated active-inference agent.",
+    "description_ja": "JEPAの潜在表現を能動推論エージェントの観測入力にし、校正された信念更新に役立つか検証する案。",
+    "reference_ids": [
+      "P-VJEPA2-25",
+      "P-DACOSTA20"
+    ],
+    "limitations_ja": "埋め込みだけでは尤度を与えない。部分観測で比較し、校正と探索性能を別々に測る必要がある。",
+    "limitations_en": "An embedding alone supplies no likelihood. Test calibration and exploration separately under partial observability.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-SR-AIF",
+    "source_id": "T-SR",
+    "target_id": "T-AIF",
+    "relation_type": "R08",
+    "directed": false,
+    "evidence_level": "E3",
+    "description_en": "Test whether cached successor occupancy can approximate parts of policy evaluation in a small model.",
+    "description_ja": "小さなモデルでSRの占有予測を再利用し、方策評価を近似できる条件を調べる案。",
+    "reference_ids": [
+      "P-DAYAN93",
+      "P-DACOSTA20"
+    ],
+    "limitations_ja": "占有分布だけでは観測の情報利得や状態の不確実性を再構成できない。適用条件と誤差を検証する。",
+    "limitations_en": "Occupancy alone does not reconstruct information gain or uncertainty about hidden state. Establish assumptions and approximation error.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-JEPA-CAUSAL",
+    "source_id": "T-JEPA",
+    "target_id": "T-CAUSAL",
+    "relation_type": "R08",
+    "directed": false,
+    "evidence_level": "E3",
+    "description_en": "Combine action-conditioned latent prediction with intervention or multi-environment data and tests of identifiability.",
+    "description_ja": "行動条件付き潜在予測に、複数環境・介入データと識別性の評価を組み合わせる案。",
+    "reference_ids": [
+      "P-VJEPA2-25",
+      "P-SCHOLKOPF21",
+      "P-CITRIS22"
+    ],
+    "limitations_ja": "行動ラベル付き予測の精度だけでは潜在因果変数の同定は支持されない。",
+    "limitations_en": "Accurate action-conditioned predictions alone do not identify latent causal variables.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-JEPA-OBJECT",
+    "source_id": "T-JEPA",
+    "target_id": "T-OBJECT",
+    "relation_type": "R08",
+    "directed": false,
+    "evidence_level": "E3",
+    "description_en": "Predict object-slot transitions and test object correspondence and generalization independently.",
+    "description_ja": "パッチ埋め込みの代わりに物体スロットの遷移を予測し、物体対応と一般化を分けて検証する案。",
+    "reference_ids": [
+      "P-IJEPA23",
+      "P-SLOT20",
+      "P-CSWM20"
+    ],
+    "limitations_ja": "スロットの置換、遮蔽下の同一性、スロットの過分割が比較上の課題。",
+    "limitations_en": "Slot permutations, occlusion and oversegmentation are confounds.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-SR-COGMAP",
+    "source_id": "T-SR",
+    "target_id": "T-COGMAP",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "Predictive-map models and abstract relational experiments instantiate or test successor-like accounts of cognitive maps.",
+    "description_ja": "海馬の予測地図モデルと抽象関係課題の研究は、訪問・遷移の予測的表現を認知地図の候補として具体化した。",
+    "reference_ids": [
+      "P-STACHENFELD17",
+      "P-GARVERT17",
+      "P-MOMENNEJAD17"
+    ],
+    "limitations_ja": "観測と計算モデルの整合性は、海馬がSRを唯一の機構として計算する証拠にはならない。",
+    "limitations_en": "Model fits do not uniquely identify the biological mechanism.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-SR-TEM",
+    "source_id": "T-SR",
+    "target_id": "T-TEM",
+    "relation_type": "R09",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "Both address structure in hippocampal–entorhinal representations. Compare discounted occupancy with TEM’s factorization of structure and sensory content.",
+    "description_ja": "いずれも海馬・嗅内系の構造的表現を説明しようとする。SRの割引占有とTEMの構造・感覚因子化を比較できる。",
+    "reference_ids": [
+      "P-STACHENFELD17",
+      "P-TEM20"
+    ],
+    "limitations_ja": "共通の課題設定で比較し、数理的な同値性や直接の派生は主張しない。",
+    "limitations_en": "A shared explanatory target establishes neither equivalence nor derivation.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-PC-AIF",
+    "source_id": "T-PC",
+    "target_id": "T-AIF",
+    "relation_type": "R03",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "Free-energy accounts discuss predictive coding as a formulation of perceptual inference, while active inference also treats action.",
+    "description_ja": "自由エネルギーの枠組みでは予測符号化を知覚推論として扱う定式化があり、能動推論は行動も扱う。",
+    "reference_ids": [
+      "P-FRISTON10",
+      "P-FRISTON17",
+      "P-RAO99"
+    ],
+    "limitations_ja": "連続・階層モデルでの議論。離散能動推論の全実装を同じ予測符号化回路とみなせない。",
+    "limitations_en": "This applies to particular formulations and does not identify a unique neural circuit or a mechanism for all discrete implementations.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-AIF-CONTROL",
+    "source_id": "T-AIF",
+    "target_id": "T-CONTROL",
+    "relation_type": "R09",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "Both use probabilistic policies or trajectories. Whence compares objectives for active inference and planning as inference.",
+    "description_ja": "共に方策・軌道を確率的に扱う。Whenceは能動推論の目的関数と推論としての計画に現れる目的関数の接点を比較する。",
+    "reference_ids": [
+      "P-WHENCE21",
+      "P-CONTROL18",
+      "P-DACOSTA20"
+    ],
+    "limitations_ja": "最適性尤度・選好・確率的遷移・情報利得の扱いに依存し、一般の同値関係ではない。",
+    "limitations_en": "The comparison depends on optimality likelihoods, preferences, dynamics and information terms. There is no general identity.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-AIF-INTRINSIC",
+    "source_id": "T-AIF",
+    "target_id": "T-INTRINSIC",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "An active-inference model explicitly relates epistemic action to curiosity, providing one formalization of intrinsic motivation.",
+    "description_ja": "能動推論の情報探索を好奇心と結び付けた計算モデルがある。内発的動機づけの一つの定式化として比較できる。",
+    "reference_ids": [
+      "P-CURIOSITY17",
+      "P-DACOSTA20",
+      "P-PATHAK17"
+    ],
+    "limitations_ja": "能動推論の情報利得とPathakらの特徴予測誤差は別の目的量。心理学的動機づけ全般を説明しない。",
+    "limitations_en": "Expected information gain and feature prediction error are different quantities. The connection covers a specific model of curiosity.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-JEPA-WORLD",
+    "source_id": "T-JEPA",
+    "target_id": "T-WORLD",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "V-JEPA 2-AC instantiates an action-conditioned latent world model evaluated in robot planning with image goals.",
+    "description_ja": "V-JEPA 2-ACは行動条件付き潜在世界モデルを構成し、画像目標のロボット計画で評価された。",
+    "reference_ids": [
+      "P-VJEPA2-25",
+      "P-IJEPA23"
+    ],
+    "limitations_ja": "画像内のマスク予測を行うI-JEPAと、行動条件付きに後学習したV-JEPA 2-ACを区別する。",
+    "limitations_en": "This result concerns action-conditioned V-JEPA 2-AC. Masked-image I-JEPA does not implement this planning setup.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-WORLD-PLANNING",
+    "source_id": "T-WORLD",
+    "target_id": "T-PLANNING",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "PlaNet uses learned latent dynamics for online planning. Dreamer provides a different use of the model through learning behavior in imagination.",
+    "description_ja": "PlaNetは学習済み潜在遷移をオンライン計画で使う。Dreamerの想像上の方策学習と使い方を比較できる。",
+    "reference_ids": [
+      "P-PLANET19",
+      "P-DREAMER25"
+    ],
+    "limitations_ja": "世界モデルからの方策学習と、実行時の軌道探索は別の設計。",
+    "limitations_en": "Learning a policy from a model and optimizing trajectories at execution time are distinct designs.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-CLS-CONTINUAL",
+    "source_id": "T-CLS",
+    "target_id": "T-CONTINUAL",
+    "relation_type": "R04",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "Rapid adaptation and retention are joint concerns. Compare reactivation in CLS with replay or episodic constraints in continual learning.",
+    "description_ja": "急速な適応と保持の両立は共通の問い。CLSの再活性化と継続学習のリプレイ・制約を比較できる。",
+    "reference_ids": [
+      "P-CLS95",
+      "P-CLS16",
+      "P-EWC17",
+      "P-GEM17"
+    ],
+    "limitations_ja": "神経系の記憶固定仮説と工学的な逐次学習評価は別。EWCはリプレイでなく重みへの制約を使う。",
+    "limitations_en": "Biological consolidation and engineering benchmarks have different evidence. EWC constrains weight changes rather than replaying examples.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-NEUROSYM-PROGRAM",
+    "source_id": "T-NEUROSYM",
+    "target_id": "T-PROGRAM",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "DeepProbLog demonstrates a program-induction example combining neural predicates with probabilistic logic.",
+    "description_ja": "DeepProbLogはニューラル述語と確率論理を組み合わせたプログラム帰納の事例を示す。",
+    "reference_ids": [
+      "P-DEEPPROBLOG18",
+      "P-DREAMCODER21"
+    ],
+    "limitations_ja": "事例で示された交差であり、分野間に全面的な包含関係は置かない。",
+    "limitations_en": "One intersection does not imply that either field contains the other.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-EMBODIED-PLANNING",
+    "source_id": "T-EMBODIED",
+    "target_id": "T-PLANNING",
+    "relation_type": "R06",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "Body and environment constrain observation and feasible actions. Making these factors explicit permits comparisons of planners across bodies.",
+    "description_ja": "身体と環境の制約は何を観測でき、どの行動系列が可能かを決める。計画器でこれらを明示すると比較しやすい。",
+    "reference_ids": [
+      "P-PFEIFER07",
+      "P-VJEPA2-25",
+      "P-PLANET19"
+    ],
+    "limitations_ja": "反応的ロボットも身体化の研究対象。身体化一般からモデル利用は導かれない。",
+    "limitations_en": "Embodied systems may also use reactive control. The link applies to model-based embodied systems.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-COGMAP-TEM",
+    "source_id": "T-COGMAP",
+    "target_id": "T-TEM",
+    "relation_type": "R02",
+    "directed": true,
+    "evidence_level": "E1",
+    "description_en": "TEM builds on cognitive-map questions and proposes a shared model for spatial and nonspatial relational memory.",
+    "description_ja": "TEMは認知地図研究の問いを引き継ぎ、空間と非空間の関係記憶を統一的にモデル化する。",
+    "reference_ids": [
+      "P-TOLMAN48",
+      "P-TEM20"
+    ],
+    "limitations_ja": "歴史的接続と具体モデルの位置づけ。認知地図理論全体をTEMで置き換える主張ではない。",
+    "limitations_en": "This is a historical and model-scoping link, not a replacement for the broader field.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-RELATIONAL-OBJECT",
+    "source_id": "T-RELATIONAL",
+    "target_id": "T-OBJECT",
+    "relation_type": "R06",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "C-SWM is an example of combining object-centric latent states with a graph-based relational inductive bias.",
+    "description_ja": "C-SWMは物体中心の潜在状態をグラフ上の相互作用で更新し、関係バイアスを組み合わせた事例。",
+    "reference_ids": [
+      "P-BATTAGLIA18",
+      "P-CSWM20"
+    ],
+    "limitations_ja": "物体分解と関係表現のどちらが寄与するかはアブレーションと設定に依存する。",
+    "limitations_en": "Contributions of object discovery and relational modeling depend on ablations and task design.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-OBJECT-WORLD",
+    "source_id": "T-OBJECT",
+    "target_id": "T-WORLD",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "C-SWM is a concrete world model that learns dynamics over object-level representations.",
+    "description_ja": "C-SWMは物体単位の表現上でダイナミクスを学習する世界モデルの具体例。",
+    "reference_ids": [
+      "P-CSWM20"
+    ],
+    "limitations_ja": "C-SWMの結果をすべての物体中心表現や実環境制御に一般化しない。",
+    "limitations_en": "The result does not cover every object representation or real-world control setting.",
+    "default_visible": true
+  },
+  {
+    "relation_id": "L-OPTIONS-PLAN",
+    "source_id": "T-HRL",
+    "target_id": "T-PLANNING",
+    "relation_type": "R05",
+    "directed": true,
+    "evidence_level": "E1",
+    "description_en": "Options provide temporally extended choices. Their original formulation includes planning with semi-Markov option models.",
+    "description_ja": "Optionsを導入すると、計画に可変長の時間抽象を組み込める。SMDPのモデルを使った計画が原論文で定式化されている。",
+    "reference_ids": [
+      "P-OPTIONS99",
+      "P-DYNA91"
+    ],
+    "limitations_ja": "矢印はOptionsから時間抽象付き計画への拡張を表す。階層型強化学習の全方式を指さない。",
+    "limitations_en": "The arrow denotes the specific contribution of options to temporally abstract planning.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-WORLD-AIF",
+    "source_id": "T-WORLD",
+    "target_id": "T-AIF",
+    "relation_type": "R03",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "Compare formulations with latent states, observations and action-conditioned transitions. Active-inference policy evaluation can incorporate preferences and epistemic value.",
+    "description_ja": "潜在状態・観測・行動に伴う遷移を持つ定式化を比較できる。能動推論では選好と情報獲得が方策評価に入る場合がある。",
+    "reference_ids": [
+      "P-PLANET19",
+      "P-DACOSTA20"
+    ],
+    "limitations_ja": "予測を再利用するという類似性は、目的関数・生成過程・学習設定の一致を含意しない。",
+    "limitations_en": "Reusing predictions does not establish matching objectives, generative assumptions or training regimes.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-AIF-PROGRAM",
+    "source_id": "T-AIF",
+    "target_id": "T-PROGRAM",
+    "relation_type": "R04",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "Both consider candidate rules consistent with observations. Compare active sampling in the three-ball task with program search in a DSL.",
+    "description_ja": "どちらも観測に合う規則の候補を扱う。三球課題での観測選択とDSL上のプログラム探索を比較できる。",
+    "reference_ids": [
+      "P-REASON26",
+      "P-DREAMCODER21",
+      "P-LAKE15"
+    ],
+    "limitations_ja": "三球課題の仮説集合は限定されており、任意のDSL探索やプログラム合成を実証しない。",
+    "limitations_en": "The three-ball study uses a constrained hypothesis set. It does not demonstrate general program synthesis.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-TEM-RELATIONAL",
+    "source_id": "T-TEM",
+    "target_id": "T-RELATIONAL",
+    "relation_type": "R10",
+    "directed": false,
+    "evidence_level": "E2",
+    "description_en": "TEM and graph-based models share a question about transferring relational structure when entities change.",
+    "description_ja": "TEMの構造再利用とグラフモデルの関係バイアスは、要素が変わるときに構造が移せるかという共通課題を持つ。",
+    "reference_ids": [
+      "P-TEM20",
+      "P-BATTAGLIA18"
+    ],
+    "limitations_ja": "TEMとグラフネットワークの実装上の派生関係は主張しない。",
+    "limitations_en": "This is a comparison of questions and does not establish architectural derivation.",
+    "default_visible": false
+  },
+  {
+    "relation_id": "L-JEPA-PLANNING",
+    "source_id": "T-JEPA",
+    "target_id": "T-PLANNING",
+    "relation_type": "R07",
+    "directed": false,
+    "evidence_level": "E1",
+    "description_en": "V-JEPA 2-AC plans actions using latent rollouts toward an image goal.",
+    "description_ja": "V-JEPA 2-ACは画像目標に近づくため、潜在ロールアウトに基づいて行動を計画した。",
+    "reference_ids": [
+      "P-VJEPA2-25"
+    ],
+    "limitations_ja": "少数の環境・ロボット設定で示された結果。一般的な身体知能や計画能力への外挿には検証が要る。",
+    "limitations_en": "The experiments involve specific robot setups and tasks. Broader claims require additional testing.",
+    "default_visible": false
+  }
+]

@@ -1,0 +1,84 @@
+name: Deploy Beyond LLMs to GitHub Pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      approved:
+        description: 'The owner approved this exact commit, target URL, version and rights'
+        required: true
+        default: false
+        type: boolean
+      approved_commit:
+        description: 'Full Git commit SHA approved for deployment'
+        required: true
+        type: string
+      public_url:
+        description: 'Approved canonical HTTPS URL ending in /'
+        required: true
+        type: string
+      publication_date:
+        description: 'First public date of this release (JST, YYYY-MM-DD)'
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ inputs.approved && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalogue and reconstruct candidate
+        env:
+          APPROVED_COMMIT: ${{ inputs.approved_commit }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$APPROVED_COMMIT"
+          python3 scripts/validate-data.py --check-v1
+          python3 scripts/build.py --preview validation/preview/beyond_llms_preview.html
+          git diff --exit-code -- site validation/preview
+          test -z "$(git ls-files --others --exclude-standard -- site)"
+          python3 tests/test_data.py
+          python3 tests/test_release.py
+      - name: Test the candidate in Chromium
+        run: |
+          python3 -m pip install -r tests/requirements.txt
+          python3 -m playwright install --with-deps chromium --only-shell
+          python3 tests/test_browser.py --preview validation/preview/beyond_llms_preview.html
+      - name: Generate and verify the approved Pages artifact
+        env:
+          APPROVED_URL: ${{ inputs.public_url }}
+          PUBLICATION_DATE: ${{ inputs.publication_date }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.event.repository.name }}
+          IS_PRIVATE: ${{ github.event.repository.private }}
+          REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          test "$APPROVED_URL" = "https://${OWNER,,}.github.io/$REPO/"
+          args=(--public-url "$APPROVED_URL" --publication-date "$PUBLICATION_DATE")
+          if [ "$IS_PRIVATE" = false ]; then args+=(--repository-url "$REPOSITORY_URL"); fi
+          python3 scripts/build.py "${args[@]}"
+          python3 tests/test_release.py --public-url "$APPROVED_URL" --publication-date "$PUBLICATION_DATE"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - uses: actions/deploy-pages@v4
+        id: deployment

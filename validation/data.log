@@ -1,0 +1,21 @@
+PASS contrast body: 16.78:1
+PASS contrast muted: 8.24:1
+PASS contrast CTA: 9.97:1
+PASS contrast default node: 13.23:1
+PASS contrast muted node: 9.08:1
+PASS contrast selected node: 10.53:1
+PASS contrast pressed control: 10.38:1
+PASS contrast progress status: 10.61:1
+PASS contrast hypothesis label: 11.16:1
+PASS contrast links: 10.78:1
+PASS contrast dimension D01: 6.35:1
+PASS contrast dimension D02: 6.99:1
+PASS contrast dimension D03: 7.62:1
+PASS contrast dimension D04: 6.12:1
+PASS contrast dimension D05: 6.19:1
+PASS contrast dimension D06: 7.32:1
+PASS contrast dimension D07: 6.12:1
+PASS contrast dimension D08: 5.69:1
+PASS non-text contrast focus: 13.53:1
+PASS non-text contrast control outline: 3.09:1
+PASS catalogue snapshot, eight invalid fixtures and candidate → in progress → published migration

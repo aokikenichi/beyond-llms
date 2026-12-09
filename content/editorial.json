@@ -1,0 +1,257 @@
+{
+  "version": "1.0.0-alpha",
+  "researchDate": "2026-12-08",
+  "analysisEn": {
+    "目的と種類": [
+      "Purpose and category",
+      "An architecture for learning representations through prediction.",
+      "A mathematical framework that separates occupancy prediction and reward.",
+      "A mathematical framework linking perception, learning and action with a generative model."
+    ],
+    "問題設定": [
+      "Problem",
+      "Predict the representation of one part of an observation from another.",
+      "Estimate where a policy will take the agent in the future.",
+      "Infer states from observations and evaluate policies by preferences and information gain."
+    ],
+    "表現の対象": [
+      "Representation",
+      "Target embeddings for data such as images and video.",
+      "Discounted occupancy by state. Some extensions accumulate features.",
+      "Posterior beliefs about hidden states, parameters and other quantities."
+    ],
+    "予測の対象": [
+      "Prediction",
+      "Masked regions, future embeddings or, in some implementations, latent states following actions.",
+      "Discounted cumulative visits to states or occupancy of features.",
+      "Future states or observations under a policy and, depending on the formulation, information gain."
+    ],
+    "学習の仕組み": [
+      "Learning",
+      "Context and target encoders, latent prediction loss, masking and collapse prevention.",
+      "Temporal difference learning, model-based computation, or learning features and network parameters.",
+      "Variational inference updates beliefs. Parameter learning and structure learning depend on the model."
+    ],
+    "数理的基盤": [
+      "Mathematics",
+      "Embedding-space losses, representation learning and techniques such as regularization or stopping gradients.",
+      "Markov transitions, discounted sums, resolvents and Bellman-style recursion.",
+      "Probabilistic generative models, variational inference, prior preferences and expected free energy."
+    ],
+    "時間": [
+      "Time",
+      "Can predict within a single image. Video and control models may explicitly incorporate time and actions.",
+      "Accumulates discounted policy-induced transitions.",
+      "Includes sequential state estimation and formulations with finite policy horizons."
+    ],
+    "環境との相互作用": [
+      "Interaction",
+      "Image and video pretraining uses observational data. V-JEPA 2-AC additionally uses action data and physical robot evaluations.",
+      "A fixed or learned policy determines visitation. Off-policy estimation is a separate problem.",
+      "Action changes observations, which in turn update beliefs."
+    ],
+    "世界モデル": [
+      "World models",
+      "Some implementations learn action-conditioned transitions.",
+      "Aggregates multi-step outcomes under a fixed policy. Generating outcomes for arbitrary action sequences requires an additional model.",
+      "Uses a generative model with observations, transitions and preferences."
+    ],
+    "記憶と汎化": [
+      "Memory and generalization",
+      "Embeddings may transfer across tasks or distributions. Retaining episodes is a separate problem.",
+      "Reuse after a reward change depends on the policy, transition and feature assumptions.",
+      "Experience updates beliefs or parameters. Structural generalization depends on the hypothesis space."
+    ],
+    "行動選択": [
+      "Action selection",
+      "Some implementations search and evaluate actions through an action-conditioned model.",
+      "Supports value decomposition and policy improvement. An update rule is needed to change the policy.",
+      "Compares or samples policies. Exploration depends on objectives, the model and inference."
+    ],
+    "脳科学": [
+      "Neuroscience",
+      "Predictive representation offers a point of comparison. Identifying a neural mechanism requires separate evidence.",
+      "Predictive hippocampal maps fit some behavioral data. Identifying the circuitry requires further experiments.",
+      "Offers process hypotheses for brain and behavior. Normative principles and neural implementation require distinct evaluations."
+    ],
+    "LLMとの関係": [
+      "Language models",
+      "V-JEPA 2 reports video QA with an LLM. Its robot planning experiments use image goals.",
+      "Evaluating language goals with a separate occupancy representation is an editorial hypothesis.",
+      "Updating language-generated hypotheses with a separate observation model is an editorial hypothesis."
+    ],
+    "主な限界": [
+      "Limits",
+      "Collapse, task-relevant information, long-horizon drift and out-of-distribution calibration.",
+      "Dependence on policy and transitions, approximation error and partial observability.",
+      "EFE definitions and implementation, cost of search, model misspecification and empirical identifiability."
+    ]
+  },
+  "uncertainty": {
+    "ja": [
+      "不確実性",
+      "分布外での校正と長期予測の誤差が課題。予測対象と評価は実装に依存。",
+      "方策と遷移に条件づけた期待訪問を表す。部分観測と近似誤差に注意。",
+      "観測から状態の事後信念を更新し、定式化に応じて情報獲得を方策評価に反映する。"
+    ],
+    "en": [
+      "Uncertainty",
+      "Long-horizon error and out-of-distribution calibration are open issues. The target and evaluation depend on the implementation.",
+      "Represents expected visitation conditional on policy and transitions. Partial observability and approximation error matter.",
+      "Updates posterior beliefs after observations and may include information gain in policy evaluation, depending on the formulation."
+    ]
+  },
+  "analysisSources": [
+    "P-LECUN22",
+    "P-IJEPA23",
+    "P-VJEPA2-25",
+    "P-DAYAN93",
+    "P-DACOSTA20",
+    "P-WHENCE21",
+    "P-SR-AIF22",
+    "P-SR-AIF26",
+    "P-SIGREG-AIF26",
+    "P-CITRIS22"
+  ],
+  "frontiers": {
+    "T-CAUSAL": {
+      "scope_en": "Connects predictive representations with the identification of causal factors. Cover structural causal models, invariance, and temporal interventions with known targets. Evaluate generalization separately on held-out environments.",
+      "demo_en": "Create videos with spuriously correlated visual features and causal variables. Evaluate prediction after a shift and latent identification under intervention separately.",
+      "row": "**Causal Representation Learning**"
+    },
+    "T-WORLD": {
+      "scope_en": "Provides a bridge across the three volumes. Focus on how learned latent transitions are used in PlaNet, Dreamer and V-JEPA 2-AC.",
+      "demo_en": "Compare online planning and policy learning in imagination in the same small control task. Measure long-horizon error, success and budget.",
+      "row": "**World Models**"
+    },
+    "T-PROGRAM": {
+      "scope_en": "Extends reasoning through language-based proposals, execution and discrimination with counterexamples.",
+      "demo_en": "Show several consistent rules in a small DSL. Add one observation and measure the candidates that remain and accuracy on new examples.",
+      "row": "**Program Induction**"
+    },
+    "T-CLS": {
+      "scope_en": "Opens the memory dimension. Connect hippocampal and cortical theory, replay and continual learning while tracking the kind of evidence.",
+      "demo_en": "Compare a single learner with fast and slow learners at equal capacity. Measure retention, integration and the impact of erroneous replay.",
+      "row": "**Complementary Learning Systems**"
+    },
+    "T-OBJECT": {
+      "scope_en": "Focuses on objects and relations as prediction units. Connect to causal representation while evaluating decomposition and tracking independently.",
+      "demo_en": "Track moving objects with slots under occlusion. Measure matching, identity persistence and generalization of interactions.",
+      "row": "**Object-Centric Learning**"
+    },
+    "T-EMBODIED": {
+      "scope_en": "Adds the causal contribution of the body to prediction and action. Focus on sensorimotor coupling and interventions on morphology.",
+      "demo_en": "Hold the controller fixed and change the body or sensors. Compare observability, transfer and goal attainment.",
+      "row": "**Embodied Intelligence**"
+    }
+  },
+  "roadmap": {
+    "T-COGMAP": {
+      "row": "Cognitive Maps",
+      "en": "Center spatial and abstract relational structure and clarify the scope alongside the SR volume. Compare compressed graphs or changing routes."
+    },
+    "T-TEM": {
+      "row": "TEM",
+      "en": "Use TEM as a pillar of cognitive maps. Revisit a standalone volume as comparative and follow-up work accumulates."
+    },
+    "T-GWT": {
+      "row": "Global Workspace Theory",
+      "en": "Review GWT and GNW, access and reporting, and predictions that distinguish competing theories."
+    },
+    "T-PC": {
+      "row": "Predictive Coding",
+      "en": "Compare neural prediction and engineering implementations, with the active inference volume as context."
+    },
+    "T-HRL": {
+      "row": "Hierarchical RL",
+      "en": "Use the options SMDP and a long-horizon demo to compare learned and hand-designed skills."
+    },
+    "T-INTRINSIC": {
+      "row": "Intrinsic Motivation",
+      "en": "Compare information gain, prediction error and learning progress. Start with an exploration demo where noise changes choices."
+    },
+    "T-CONTINUAL": {
+      "row": "Continual Learning",
+      "en": "Use CLS as a biological bridge. Focus a separate volume on sequential benchmarks and retention budgets."
+    },
+    "T-NEUROSYM": {
+      "row": "Neuro-Symbolic AI",
+      "en": "Focus on inference formalism and verification. Connect to the program induction case study."
+    },
+    "T-CONTROL": {
+      "row": "Control as Inference",
+      "en": "Use as a mathematical companion to active inference, comparing stochastic transitions and optimality."
+    },
+    "T-RELATIONAL": {
+      "row": "Relational Learning",
+      "en": "Focus on graph inductive biases and size generalization. Distinguish units of evaluation from object slots and TEM."
+    },
+    "T-PLANNING": {
+      "row": "Model-Based Planning",
+      "en": "Start with a path from World Models about model rollouts and replanning."
+    },
+    "T-META": {
+      "row": "Meta-Learning",
+      "en": "Compare few-shot, sequential and in-context learning with a shared task split to clarify where the adaptation framework helps."
+    },
+    "T-OPEN": {
+      "row": "Open-Ended Learning",
+      "en": "Compare diversity, novelty and task generation. Focus a volume on measuring sustained open-endedness."
+    },
+    "T-EMCOMM": {
+      "row": "Emergent Communication",
+      "en": "Test causal use of signals and generalization to different partners and settings. Start with a small reference game."
+    },
+    "T-COLLECTIVE": {
+      "row": "Collective Intelligence",
+      "en": "Distinguish collective performance in human groups and artificial agents. Use shared tasks with communication interventions and matched budgets."
+    }
+  },
+  "e0": {
+    "ja": "SRと相補学習システム（CLS）の特定の機構的関係は、Step 1の選定文献で確認できず、採用を保留しました。",
+    "en": "Step 1 left a specific mechanistic link between SR and complementary learning systems (CLS) on hold after reviewing the selected sources."
+  },
+  "bridge": {
+    "ja": "T字路の隠れゴール、視覚の外乱、変更できる報酬を使った教育デモ案です。潜在予測の精度、方策変更後の占有推定誤差、観測選択の情報利得、下流タスクの成功率を、同じ情報・計算予算で比較します。",
+    "en": "This proposed educational demo uses a T-maze with a hidden goal, visual distractors and changeable rewards. Compare latent prediction accuracy, occupancy estimation error after a policy change, information gain from observations and downstream success under equal information and compute budgets."
+  },
+  "checksJa": {
+    "Indexed primary PDF and public JEPA catalogue": "索引に収録された一次PDFおよび公開JEPA文献目録",
+    "CVF proceedings and primary PDF abstract": "CVF会議録および原著PDFの要旨",
+    "arXiv metadata, abstract and selected planning sections": "arXivの書誌、要旨および計画に関する一部の節",
+    "Crossref publisher metadata": "Crossrefの出版社登録書誌",
+    "Original publication or preprint metadata": "原著の掲載情報またはプレプリントの書誌",
+    "PubMed record and accessible full-text synthesis": "PubMedの記録および閲覧可能な総説本文",
+    "Crossref metadata and author manuscript, policy derivation and note on variational control": "Crossrefの書誌および著者稿の方策導出と変分制御に関する注",
+    "PubMed DOI and UCL author manuscript": "PubMed掲載のDOIおよびUCLの著者稿",
+    "Crossref publisher metadata and arXiv abstract": "Crossrefの出版社登録書誌およびarXivの要旨",
+    "Crossref metadata and PubMed abstract": "Crossrefの書誌およびPubMedの要旨",
+    "Crossref metadata and eLife abstract": "Crossrefの書誌およびeLifeの要旨",
+    "PubMed metadata and abstract": "PubMedの書誌と要旨",
+    "Author bibliography and Cambridge catalogue notice": "著者の文献一覧とCambridgeの目録案内",
+    "arXiv record and author manuscript §§4–7": "arXivの書誌と著者稿の第4〜7節",
+    "PubMed bibliographic record and author manuscript §§3–5": "PubMedの書誌と著者稿の第3〜5節",
+    "arXiv record and author manuscript §4.2 and Table 4": "arXivの書誌と著者稿の第4.2節・表4",
+    "Bibliographic record and selected original passages": "書誌と原著の該当箇所",
+    "Bibliographic record and original abstract": "書誌と原著要旨",
+    "Bibliographic record or publisher-registered abstract only": "書誌または出版社登録要旨まで"
+  },
+  "noteJa": {
+    "2019 preprint URL, conference year used": "リンク先は2019年プレプリント。表記年は会議開催年。",
+    "Preprint version of POET, distinct from the GECCO publication title": "リンク先はPOETのプレプリント版。GECCO掲載版と題名が異なる。",
+    "2016 preprint URL, conference year used": "リンク先は2016年プレプリント。表記年は会議開催年。",
+    "2022 preprint, proceedings published 2023": "2022年プレプリント。会議録掲載は2023年。",
+    "2022 preprint URL, conference year used": "リンク先は2022年プレプリント。表記年は会議開催年。",
+    "original book": "原著書籍",
+    "Journal article with a separate arXiv author manuscript": "学術誌版。別途arXivで著者稿を閲覧可能。",
+    "Theoretical preprint with empirical tests deferred": "理論プレプリント。実証試験は今後の課題。",
+    "Author correction (2018): equation 7, DOI 10.1038/s41593-018-0133-1": "著者訂正（2018年）あり。式(7)、DOI 10.1038/s41593-018-0133-1。",
+    "The publisher lists Cogitate Consortium as a group author alongside the named authors": "出版社の掲載情報には、個人著者とともに団体著者のCogitate Consortiumが記載されています。",
+    "GECCO proceedings version. The related arXiv manuscript has a different title.": "GECCO会議録版。関連するarXiv版の表題は異なります。",
+    "Perspective article in Proceedings of the IEEE. The arXiv link leads to the author manuscript.": "Proceedings of the IEEEの展望論文。arXivは著者稿です。",
+    "Tutorial and review hosted as an arXiv preprint": "arXivプレプリントとして公開されたチュートリアル・レビュー。",
+    "Conference held in 2022. Proceedings published in 2023. The arXiv version uses a different author order.": "会議は2022年開催、会議録刊行は2023年。arXiv版は著者順が異なります。"
+  },
+  "updatedOn": "2026-12-09",
+  "publicationDate": null
+}

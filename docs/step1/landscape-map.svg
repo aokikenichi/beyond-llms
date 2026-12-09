@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="925" viewBox="0 0 1440 925" role="img" aria-labelledby="title desc"><title id="title">Beyond LLMs — Intelligence Landscape Map</title><desc id="desc">24テーマを8領域に配置。JEPA、SR、能動推論は二重丸で公開済み。8本の初期表示線は文献が示す直接の関係か、文献に基づく解釈。</desc><g font-family="Inter, 'Noto Sans CJK JP', 'Noto Sans', sans-serif">
+<rect x="0" y="0" width="1440" height="925" rx="0" fill="#0D1420" stroke="none"/>
+<text x="43" y="50" font-size="15" fill="#78E3CC" font-weight="730" letter-spacing="3">BEYOND LLMS</text>
+<text x="42" y="110" font-size="46" fill="#F2F4FA" font-weight="700" letter-spacing="-0.7">Intelligence Landscape Map</text>
+<text x="45" y="152" font-size="21" fill="#AAB8CC" font-weight="400" letter-spacing="0">知能研究の地図を、公開済みの3巻からたどる。</text>
+<text x="1117" y="54" font-size="13" fill="#AAB8CC" font-weight="720" letter-spacing="1.3">24 TOPICS   /   8 DIMENSIONS</text>
+<path d="M42 188L1398 188" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="213" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="59" y="241" font-size="12" fill="#77C6F7" font-weight="730" letter-spacing="1.4">D01</text>
+<text x="103" y="242" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Representation</text>
+<text x="59" y="270" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">表現する知能</text>
+<path d="M59 284L349 284" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386" y="213" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="403" y="241" font-size="12" fill="#64DBB3" font-weight="730" letter-spacing="1.4">D02</text>
+<text x="447" y="242" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Prediction</text>
+<text x="403" y="270" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">予測する知能</text>
+<path d="M403 284L693 284" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730" y="213" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="747" y="241" font-size="12" fill="#FFC47B" font-weight="730" letter-spacing="1.4">D03</text>
+<text x="791" y="242" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Agency</text>
+<text x="747" y="270" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">行動する知能</text>
+<path d="M747 284L1037 284" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1074" y="213" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="1091" y="241" font-size="12" fill="#F6A692" font-weight="730" letter-spacing="1.4">D07</text>
+<text x="1135" y="242" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Embodiment</text>
+<text x="1091" y="270" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">身体を持つ知能</text>
+<path d="M1091 284L1381 284" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="554" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="59" y="582" font-size="12" fill="#C5ADFF" font-weight="730" letter-spacing="1.4">D04</text>
+<text x="103" y="583" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Memory</text>
+<text x="59" y="611" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">記憶する知能</text>
+<path d="M59 625L349 625" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386" y="554" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="403" y="582" font-size="12" fill="#F2A5C0" font-weight="730" letter-spacing="1.4">D05</text>
+<text x="447" y="583" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Reasoning &amp; Integration</text>
+<text x="403" y="611" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">推論・統合する知能</text>
+<path d="M403 625L693 625" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730" y="554" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="747" y="582" font-size="12" fill="#B7D67A" font-weight="730" letter-spacing="1.4">D06</text>
+<text x="791" y="583" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Learning &amp; Adaptation</text>
+<text x="747" y="611" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">学習・適応する知能</text>
+<path d="M747 625L1037 625" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1074" y="554" width="324" height="295" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="1091" y="582" font-size="12" fill="#9EAFFF" font-weight="730" letter-spacing="1.4">D08</text>
+<text x="1135" y="583" font-size="18" fill="#F2F4FA" font-weight="680" letter-spacing="0">Collective &amp; Emergent</text>
+<text x="1091" y="611" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">集合・創発する知能</text>
+<path d="M1091 625L1381 625" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g data-relation-id="L-JEPA-SR"><title>E2 · どちらも追加の予測課題を表現に反映する。JEPAは対象埋め込み、SRは方策下の割引訪問分布を扱う。</title>
+<path d="M349 315 C367 315 385 315 403 315" fill="none" stroke="#8EA9BA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+</g>
+<g data-relation-id="L-SR-COGMAP"><title>E1 · 海馬の予測地図モデルと抽象関係課題の研究は、訪問・遷移の予測的表現を認知地図の候補として具体化した。</title>
+<path d="M59 315 H30 Q23 315 23 323 V683 Q23 693 33 693 H59" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-relation-id="L-PC-AIF"><title>E1 · 自由エネルギーの枠組みでは予測符号化を知覚推論として扱う定式化があり、能動推論は行動も扱う。</title>
+<path d="M693 352 C716 352 720 315 747 315" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-relation-id="L-AIF-INTRINSIC"><title>E1 · 能動推論の情報探索を好奇心と結び付けた計算モデルがある。内発的動機づけの一つの定式化として比較できる。</title>
+<path d="M747 315 H738 Q727 315 727 328 V646 Q727 656 738 656 H747" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-relation-id="L-JEPA-WORLD"><title>E1 · V-JEPA 2-ACは行動条件付き潜在世界モデルを構成し、画像目標のロボット計画で評価された。</title>
+<path d="M403 315 H397 Q391 315 391 325 V379 Q391 389 399 389 H403" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-relation-id="L-WORLD-PLANNING"><title>E1 · PlaNetは学習済み潜在遷移をオンライン計画で使う。Dreamerの想像上の方策学習と使い方を比較できる。</title>
+<path d="M693 389 C716 389 725 426 747 426" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-relation-id="L-CLS-CONTINUAL"><title>E2 · 急速な適応と保持の両立は共通の問い。CLSの再活性化と継続学習のリプレイ・制約を比較できる。</title>
+<path d="M349 656 H356 Q373 656 373 635 V535 Q373 524 385 524 H719 Q737 524 737 544 V693 H747" fill="none" stroke="#8EA9BA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+</g>
+<g data-relation-id="L-OBJECT-WORLD"><title>E1 · C-SWMは物体単位の表現上でダイナミクスを学習する世界モデルの具体例。</title>
+<path d="M349 426 C370 426 383 389 403 389" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-topic-id="T-JEPA"><title>結合埋め込み予測アーキテクチャ · 世界のどの情報を潜在表現の中で予測すれば、下流タスクに役立つか？</title>
+<rect x="403" y="301" width="290" height="28" rx="5" fill="#20364A" stroke="#64DBB3"/>
+<circle cx="417" cy="315" r="5" fill="#64DBB3" stroke="#64DBB3" stroke-width="1.4"/>
+<circle cx="417" cy="315" r="8" fill="none" stroke="#64DBB3" stroke-width="1"/>
+<text x="430" y="320" font-size="15" fill="#F2F4FA" font-weight="650" letter-spacing="0">JEPA</text>
+<text x="635" y="319" font-size="11" fill="#64DBB3" font-weight="700" letter-spacing="0">Vol. 01</text>
+</g>
+<g data-topic-id="T-SR"><title>サクセサ表象 · ある方策に従ったとき、どの状態を今後どれだけ訪れるか？</title>
+<rect x="59" y="301" width="290" height="28" rx="5" fill="#20364A" stroke="#77C6F7"/>
+<circle cx="73" cy="315" r="5" fill="#77C6F7" stroke="#77C6F7" stroke-width="1.4"/>
+<circle cx="73" cy="315" r="8" fill="none" stroke="#77C6F7" stroke-width="1"/>
+<text x="86" y="320" font-size="15" fill="#F2F4FA" font-weight="650" letter-spacing="0">Successor Representation</text>
+<text x="291" y="319" font-size="11" fill="#77C6F7" font-weight="700" letter-spacing="0">Vol. 02</text>
+</g>
+<g data-topic-id="T-AIF"><title>能動推論 · 不確かな世界で、何を信じ、何を観測しに行き、どう行動するか？</title>
+<rect x="747" y="301" width="290" height="28" rx="5" fill="#20364A" stroke="#FFC47B"/>
+<circle cx="761" cy="315" r="5" fill="#FFC47B" stroke="#FFC47B" stroke-width="1.4"/>
+<circle cx="761" cy="315" r="8" fill="none" stroke="#FFC47B" stroke-width="1"/>
+<text x="774" y="320" font-size="15" fill="#F2F4FA" font-weight="650" letter-spacing="0">Active Inference</text>
+<text x="979" y="319" font-size="11" fill="#FFC47B" font-weight="700" letter-spacing="0">Vol. 03</text>
+</g>
+<g data-topic-id="T-CAUSAL"><title>因果表現学習 · 観測から、介入による変化を説明できる変数をどう見つけるか？</title>
+<rect x="59" y="338" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="73" cy="352" r="5" fill="#151F2E" stroke="#77C6F7" stroke-width="1.4"/>
+<text x="86" y="357" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Causal Rep. Learning</text>
+</g>
+<g data-topic-id="T-TEM"><title>トールマン–アイヘンバウム・マシン · 場所の記憶と、場所を越えて使い回せる関係構造をどう学ぶか？</title>
+<rect x="59" y="375" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="73" cy="389" r="5" fill="#151F2E" stroke="#77C6F7" stroke-width="1.4"/>
+<text x="86" y="394" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">TEM</text>
+<text x="271" y="393" font-size="11" fill="#AAB8CC" font-weight="400" letter-spacing="0">認知地図</text>
+</g>
+<g data-topic-id="T-OBJECT"><title>物体中心学習 · 画像や動画を、物体ごとの情報と相互作用にどう分けるか？</title>
+<rect x="59" y="412" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="73" cy="426" r="5" fill="#151F2E" stroke="#77C6F7" stroke-width="1.4"/>
+<text x="86" y="431" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Object-Centric</text>
+</g>
+<g data-topic-id="T-GWT"><title>グローバル・ワークスペース理論 · 局所処理された情報が、複数の認知機能で利用できるようになる条件は？</title>
+<rect x="403" y="642" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="417" cy="656" r="5" fill="#151F2E" stroke="#F2A5C0" stroke-width="1.4"/>
+<text x="430" y="661" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">GWT / GNW</text>
+</g>
+<g data-topic-id="T-CLS"><title>相補学習システム · 一度の経験を素早く覚えながら、長期的な知識をどう保つか？</title>
+<rect x="59" y="642" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="73" cy="656" r="5" fill="#151F2E" stroke="#C5ADFF" stroke-width="1.4"/>
+<text x="86" y="661" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Complementary Learning Systems</text>
+</g>
+<g data-topic-id="T-PC"><title>予測符号化 · 今見えているものを説明するのに、予測との差をどう使うか？</title>
+<rect x="403" y="338" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="417" cy="352" r="5" fill="#151F2E" stroke="#64DBB3" stroke-width="1.4"/>
+<text x="430" y="357" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Predictive Coding</text>
+</g>
+<g data-topic-id="T-WORLD"><title>世界モデル · 内部モデルで行動の結果を試し、意思決定に使うには何が必要か？</title>
+<rect x="403" y="375" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="417" cy="389" r="5" fill="#151F2E" stroke="#64DBB3" stroke-width="1.4"/>
+<text x="430" y="394" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">World Models</text>
+</g>
+<g data-topic-id="T-HRL"><title>階層型強化学習 · 細かな行動をまとめ、長い課題をどう扱うか？</title>
+<rect x="747" y="338" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="352" r="5" fill="#151F2E" stroke="#FFC47B" stroke-width="1.4"/>
+<text x="774" y="357" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Hierarchical RL</text>
+</g>
+<g data-topic-id="T-INTRINSIC"><title>内発的動機づけ · 外から報酬が与えられないとき、何を試す価値があるか？</title>
+<rect x="747" y="642" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="656" r="5" fill="#151F2E" stroke="#B7D67A" stroke-width="1.4"/>
+<text x="774" y="661" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Intrinsic Motivation</text>
+</g>
+<g data-topic-id="T-CONTINUAL"><title>継続学習 · 環境やタスクが変わり続けるとき、過去の知識をどう保つか？</title>
+<rect x="747" y="679" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="693" r="5" fill="#151F2E" stroke="#B7D67A" stroke-width="1.4"/>
+<text x="774" y="698" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Continual Learning</text>
+</g>
+<g data-topic-id="T-META"><title>メタ学習 · 過去のタスクから、新しいタスクを速く学ぶ方法をどう身につけるか？</title>
+<rect x="747" y="716" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="730" r="5" fill="#151F2E" stroke="#B7D67A" stroke-width="1.4"/>
+<text x="774" y="735" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Meta-Learning</text>
+</g>
+<g data-topic-id="T-PROGRAM"><title>プログラム帰納 · 少数の例から、別の問題にも使える規則をどう見つけるか？</title>
+<rect x="403" y="679" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="417" cy="693" r="5" fill="#151F2E" stroke="#F2A5C0" stroke-width="1.4"/>
+<text x="430" y="698" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Program Induction</text>
+</g>
+<g data-topic-id="T-NEUROSYM"><title>ニューラル・シンボリックAI · 学習したパターンと明示的な規則をどう組み合わせるか？</title>
+<rect x="403" y="716" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="417" cy="730" r="5" fill="#151F2E" stroke="#F2A5C0" stroke-width="1.4"/>
+<text x="430" y="735" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Neuro-Symbolic AI</text>
+</g>
+<g data-topic-id="T-EMBODIED"><title>身体化知能 · 体の形やセンサーの配置は、何を学び、どう動けるかをどう変えるか？</title>
+<rect x="1091" y="301" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="1105" cy="315" r="5" fill="#151F2E" stroke="#F6A692" stroke-width="1.4"/>
+<text x="1118" y="320" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Embodied Intelligence</text>
+</g>
+<g data-topic-id="T-OPEN"><title>オープンエンド学習 · 課題も技能も増え続ける学習環境をどう設計できるか？</title>
+<rect x="747" y="753" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="767" r="5" fill="#151F2E" stroke="#B7D67A" stroke-width="1.4"/>
+<text x="774" y="772" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Open-Ended Learning</text>
+</g>
+<g data-topic-id="T-EMCOMM"><title>創発的コミュニケーション · 協力するエージェントの間で、何を意味する合図が生まれるか？</title>
+<rect x="1091" y="642" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="1105" cy="656" r="5" fill="#151F2E" stroke="#9EAFFF" stroke-width="1.4"/>
+<text x="1118" y="661" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Emergent Communication</text>
+</g>
+<g data-topic-id="T-COLLECTIVE"><title>集合知能 · 相互作用の設計は、集団が解ける問題をどう変えるか？</title>
+<rect x="1091" y="679" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="1105" cy="693" r="5" fill="#151F2E" stroke="#9EAFFF" stroke-width="1.4"/>
+<text x="1118" y="698" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Collective Intelligence</text>
+</g>
+<g data-topic-id="T-CONTROL"><title>推論としての制御 · 望ましい行動系列の探索を、確率的推論としてどう書けるか？</title>
+<rect x="747" y="375" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="389" r="5" fill="#151F2E" stroke="#FFC47B" stroke-width="1.4"/>
+<text x="774" y="394" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Control as Inference</text>
+</g>
+<g data-topic-id="T-COGMAP"><title>認知地図 · 探索した場所や見えない関係を、どのような内的地図として使うか？</title>
+<rect x="59" y="679" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="73" cy="693" r="5" fill="#151F2E" stroke="#C5ADFF" stroke-width="1.4"/>
+<text x="86" y="698" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Cognitive Maps</text>
+</g>
+<g data-topic-id="T-RELATIONAL"><title>関係学習 · 個々の要素より、その間の関係を表現すると何が一般化するか？</title>
+<rect x="59" y="449" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="73" cy="463" r="5" fill="#151F2E" stroke="#77C6F7" stroke-width="1.4"/>
+<text x="86" y="468" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Relational Learning</text>
+</g>
+<g data-topic-id="T-PLANNING"><title>モデルベース計画 · モデルが予測する結果を使って、どの行動系列を選ぶか？</title>
+<rect x="747" y="412" width="290" height="28" rx="5" fill="#192638" stroke="#27384C"/>
+<circle cx="761" cy="426" r="5" fill="#151F2E" stroke="#FFC47B" stroke-width="1.4"/>
+<text x="774" y="431" font-size="15" fill="#CFDAE8" font-weight="450" letter-spacing="0">Model-Based Planning</text>
+</g>
+<circle cx="49" cy="889" r="5" fill="#78E3CC" stroke="#78E3CC" stroke-width="1"/>
+<circle cx="49" cy="889" r="8" fill="none" stroke="#78E3CC" stroke-width="1"/>
+<text x="65" y="894" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">個別マップ公開済み</text>
+<circle cx="237" cy="889" r="5" fill="#0D1420" stroke="#AEC0D5" stroke-width="1.4"/>
+<text x="252" y="894" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">候補</text>
+<path d="M336 889L370 889" fill="none" stroke="#B3BFD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382" y="894" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">E1 直接の根拠</text>
+<path d="M528 889H562" fill="none" stroke="#8EA9BA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="574" y="894" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">E2 文献に基づく解釈</text>
+<text x="1043" y="894" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">位置は編集上の配置。距離は類似度を表しません。</text>
+</g></svg>

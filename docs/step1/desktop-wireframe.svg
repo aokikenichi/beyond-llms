@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" role="img" aria-labelledby="title desc"><title id="title">Beyond LLMs — Desktop wireframe</title><desc id="desc">デスクトップ。検索・フィルター、地図、詳細パネルを同時表示。下に公開巻などのセクションが続く。</desc><g font-family="Inter, 'Noto Sans CJK JP', 'Noto Sans', sans-serif">
+<rect x="0" y="0" width="1440" height="1020" rx="0" fill="#0D1420" stroke="none"/>
+<rect x="0" y="0" width="1440" height="68" rx="0" fill="#151F2E" stroke="none"/>
+<text x="52" y="43" font-size="25" fill="#F2F4FA" font-weight="720" letter-spacing="0">Beyond LLMs</text>
+<text x="692" y="42" font-size="16" fill="#AAB8CC" font-weight="500" letter-spacing="0">研究地図        公開済み        知能の領域        今後の探索</text>
+<rect x="1293" y="15" width="95" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="1306" y="39.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">日本語  /  EN</text>
+<text x="53" y="129" font-size="38" fill="#F2F4FA" font-weight="690" letter-spacing="-0.3">Mapping the Uncharted Territory of Intelligence.</text>
+<text x="56" y="165" font-size="19" fill="#AAB8CC" font-weight="400" letter-spacing="0">世界を表現し、未来を予測し、不確実な状況で行動する研究をたどる。</text>
+<rect x="55" y="188" width="128" height="38" rx="7" fill="#78E3CC" stroke="none"/>
+<text x="68" y="212.0" font-size="14" fill="#0D1420" font-weight="650" letter-spacing="0">地図を探索</text>
+<path d="M54 251L1387 251" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="296" font-size="27" fill="#F2F4FA" font-weight="690" letter-spacing="0">Intelligence Landscape Map</text>
+<rect x="1108" y="266" width="84" height="37" rx="7" fill="#78E3CC" stroke="none"/>
+<text x="1121" y="289.5" font-size="14" fill="#0D1420" font-weight="650" letter-spacing="0">俯瞰</text>
+<rect x="1197" y="266" width="89" height="37" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="1210" y="289.5" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">関連探索</text>
+<rect x="1291" y="266" width="97" height="37" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="1304" y="289.5" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">一覧</text>
+<rect x="54" y="321" width="267" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="67" y="345.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">テーマ名・略称で検索</text>
+<rect x="332" y="321" width="150" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="345" y="345.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">研究領域  ▾</text>
+<rect x="493" y="321" width="150" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="506" y="345.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">学問領域  ▾</text>
+<rect x="654" y="321" width="150" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="667" y="345.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">公開状況  ▾</text>
+<rect x="815" y="321" width="140" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="828" y="345.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">関係  ▾</text>
+<rect x="966" y="321" width="142" height="38" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="979" y="345.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">根拠  ▾</text>
+<rect x="54" y="376" width="924" height="384" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<rect x="997" y="376" width="391" height="384" rx="12" fill="#151F2E" stroke="#2B3B50"/>
+<text x="72" y="405" font-size="13" fill="#AAB8CC" font-weight="670" letter-spacing="0">俯瞰  /  表示例（抜粋）</text>
+<rect x="78" y="426" width="274" height="139" rx="8" fill="#172437" stroke="#2B3B50"/>
+<text x="92" y="451" font-size="14" fill="#77C6F7" font-weight="680" letter-spacing="0">表現</text>
+<rect x="368" y="426" width="275" height="139" rx="8" fill="#172437" stroke="#2B3B50"/>
+<text x="382" y="451" font-size="14" fill="#64DBB3" font-weight="680" letter-spacing="0">予測</text>
+<rect x="659" y="426" width="288" height="139" rx="8" fill="#172437" stroke="#2B3B50"/>
+<text x="673" y="451" font-size="14" fill="#FFC47B" font-weight="680" letter-spacing="0">行動</text>
+<rect x="78" y="578" width="274" height="122" rx="8" fill="#172437" stroke="#2B3B50"/>
+<text x="92" y="603" font-size="14" fill="#C5ADFF" font-weight="680" letter-spacing="0">記憶</text>
+<rect x="368" y="578" width="275" height="122" rx="8" fill="#172437" stroke="#2B3B50"/>
+<text x="382" y="603" font-size="14" fill="#F2A5C0" font-weight="680" letter-spacing="0">推論・統合</text>
+<rect x="659" y="578" width="288" height="122" rx="8" fill="#172437" stroke="#2B3B50"/>
+<text x="673" y="603" font-size="14" fill="#B7D67A" font-weight="680" letter-spacing="0">学習・適応</text>
+<path d="M310 482L394 482" fill="none" stroke="#8EA9BA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M490 482L490 529" fill="none" stroke="#B3BFD4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 529L695 534" fill="none" stroke="#B3BFD4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M919 482H933V643H919" fill="none" stroke="#B3BFD4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="102" y="466" width="209" height="33" rx="6" fill="#1B2C40" stroke="#77C6F7"/>
+<circle cx="116" cy="482" r="4" fill="#77C6F7" stroke="#77C6F7" stroke-width="1"/>
+<circle cx="116" cy="482" r="7" fill="none" stroke="#77C6F7" stroke-width="1"/>
+<text x="127" y="487" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">サクセサ表象</text>
+<rect x="394" y="466" width="214" height="33" rx="6" fill="#264537" stroke="#64DBB3"/>
+<circle cx="408" cy="482" r="4" fill="#64DBB3" stroke="#64DBB3" stroke-width="1"/>
+<circle cx="408" cy="482" r="7" fill="none" stroke="#64DBB3" stroke-width="1"/>
+<text x="419" y="487" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">JEPA</text>
+<rect x="696" y="466" width="223" height="33" rx="6" fill="#1B2C40" stroke="#FFC47B"/>
+<circle cx="710" cy="482" r="4" fill="#FFC47B" stroke="#FFC47B" stroke-width="1"/>
+<circle cx="710" cy="482" r="7" fill="none" stroke="#FFC47B" stroke-width="1"/>
+<text x="721" y="487" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">能動推論</text>
+<rect x="103" y="514" width="208" height="33" rx="6" fill="#1B2C40" stroke="#2B3B50"/>
+<circle cx="117" cy="530" r="4" fill="#151F2E" stroke="#77C6F7" stroke-width="1"/>
+<text x="128" y="535" font-size="14" fill="#F2F4FA" font-weight="450" letter-spacing="0">因果表現学習</text>
+<rect x="394" y="514" width="214" height="33" rx="6" fill="#1B2C40" stroke="#2B3B50"/>
+<circle cx="408" cy="530" r="4" fill="#151F2E" stroke="#64DBB3" stroke-width="1"/>
+<text x="419" y="535" font-size="14" fill="#F2F4FA" font-weight="450" letter-spacing="0">世界モデル</text>
+<rect x="696" y="514" width="223" height="33" rx="6" fill="#1B2C40" stroke="#2B3B50"/>
+<circle cx="710" cy="530" r="4" fill="#151F2E" stroke="#FFC47B" stroke-width="1"/>
+<text x="721" y="535" font-size="14" fill="#F2F4FA" font-weight="450" letter-spacing="0">モデルベース計画</text>
+<rect x="103" y="627" width="208" height="33" rx="6" fill="#1B2C40" stroke="#2B3B50"/>
+<circle cx="117" cy="643" r="4" fill="#151F2E" stroke="#C5ADFF" stroke-width="1"/>
+<text x="128" y="648" font-size="14" fill="#F2F4FA" font-weight="450" letter-spacing="0">相補学習システム</text>
+<rect x="394" y="627" width="214" height="33" rx="6" fill="#1B2C40" stroke="#2B3B50"/>
+<circle cx="408" cy="643" r="4" fill="#151F2E" stroke="#F2A5C0" stroke-width="1"/>
+<text x="419" y="648" font-size="14" fill="#F2F4FA" font-weight="450" letter-spacing="0">プログラム帰納</text>
+<rect x="696" y="627" width="223" height="33" rx="6" fill="#1B2C40" stroke="#2B3B50"/>
+<circle cx="710" cy="643" r="4" fill="#151F2E" stroke="#B7D67A" stroke-width="1"/>
+<text x="721" y="648" font-size="14" fill="#F2F4FA" font-weight="450" letter-spacing="0">内発的動機づけ</text>
+<text x="72" y="735" font-size="13" fill="#AAB8CC" font-weight="400" letter-spacing="0">二重丸・巻番号＝公開済み     ○＝候補     線＝研究間の関係</text>
+<rect x="775" y="714" width="42" height="34" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="788" y="736.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">＋</text>
+<rect x="823" y="714" width="42" height="34" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="836" y="736.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">−</text>
+<rect x="872" y="714" width="84" height="34" rx="7" fill="#151F2E" stroke="#2B3B50"/>
+<text x="885" y="736.0" font-size="14" fill="#F2F4FA" font-weight="650" letter-spacing="0">リセット</text>
+<text x="1020" y="409" font-size="13" fill="#78E3CC" font-weight="700" letter-spacing="1">Vol.01  ·  公開済み</text>
+<text x="1020" y="449" font-size="32" fill="#F2F4FA" font-weight="700" letter-spacing="0">JEPA</text>
+<text x="1020" y="482" font-size="16" fill="#F2F4FA" font-weight="600" letter-spacing="0">潜在表現の中で、何を予測するか？</text>
+<text x="1020" y="518" font-size="16" fill="#AAB8CC" font-weight="400" letter-spacing="0">見えない画像領域や動画の続きを、</text>
+<text x="1020" y="543" font-size="16" fill="#AAB8CC" font-weight="400" letter-spacing="0">表現として予測する。</text>
+<rect x="1020" y="562" width="185" height="38" rx="7" fill="#78E3CC" stroke="none"/>
+<text x="1033" y="586.0" font-size="14" fill="#0D1420" font-weight="650" letter-spacing="0">個別研究マップを開く</text>
+<path d="M1020 616L1365 616" fill="none" stroke="#2B3B50" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1020" y="644" font-size="15" fill="#F2F4FA" font-weight="660" letter-spacing="0">関連研究と根拠</text>
+<text x="1020" y="673" font-size="14" fill="#AAB8CC" font-weight="400" letter-spacing="0">世界モデル  ·  E1 直接の根拠</text>
+<text x="1020" y="696" font-size="14" fill="#AAB8CC" font-weight="400" letter-spacing="0">V-JEPA 2-ACは潜在世界モデルを使い、</text>
+<text x="1020" y="719" font-size="14" fill="#AAB8CC" font-weight="400" letter-spacing="0">画像目標でのロボット計画を評価した。</text>
+<text x="54" y="815" font-size="27" fill="#F2F4FA" font-weight="690" letter-spacing="0">公開済みの研究マップ</text>
+<rect x="54" y="844" width="434" height="91" rx="9" fill="#151F2E" stroke="#2B3B50"/>
+<text x="70" y="874" font-size="12" fill="#78E3CC" font-weight="650" letter-spacing="0">Vol.01  ·  予測と表現</text>
+<text x="70" y="910" font-size="20" fill="#F2F4FA" font-weight="650" letter-spacing="0">JEPA</text>
+<rect x="504" y="844" width="434" height="91" rx="9" fill="#151F2E" stroke="#2B3B50"/>
+<text x="520" y="874" font-size="12" fill="#78E3CC" font-weight="650" letter-spacing="0">Vol.02  ·  訪問と表現</text>
+<text x="520" y="910" font-size="20" fill="#F2F4FA" font-weight="650" letter-spacing="0">Successor Representation</text>
+<rect x="954" y="844" width="434" height="91" rx="9" fill="#151F2E" stroke="#2B3B50"/>
+<text x="970" y="874" font-size="12" fill="#78E3CC" font-weight="650" letter-spacing="0">Vol.03  ·  観測と行動</text>
+<text x="970" y="910" font-size="20" fill="#F2F4FA" font-weight="650" letter-spacing="0">Active Inference</text>
+<text x="54" y="980" font-size="15" fill="#AAB8CC" font-weight="400" letter-spacing="0">続くセクション  /  知能の領域・研究をつなぐ・次の候補・調査方法</text>
+</g></svg>

@@ -1,0 +1,6 @@
+webkit 26.5
+PASS accordion sections, nav, filters, search, keyboard, detail/edges, references, links, fit and history
+PASS no page overflow in Japanese/English at 320, 390, 768, 1120, 1280 and 1440 px; mobile region/list tap
+PASS data-load failure and retry, JS-disabled routes, absent reference, empty external URL and catalogue status changes
+PASS both Pages-style subpaths and zero console errors or failed local requests in the desktop flow
+PASS offline single-file preview and its language/selection state

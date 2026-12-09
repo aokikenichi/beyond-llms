@@ -1,0 +1,7 @@
+Cold localhost 390px (3 runs): [{'ready_ms': 627, 'dom_content_loaded_ms': 202, 'layout_shift': 0.07, 'transfer_bytes': 285692, 'requests': 13}, {'ready_ms': 661, 'dom_content_loaded_ms': 110, 'layout_shift': 0.07, 'transfer_bytes': 285692, 'requests': 13}, {'ready_ms': 650, 'dom_content_loaded_ms': 124, 'layout_shift': 0.07, 'transfer_bytes': 285692, 'requests': 13}]
+Cold localhost 1440px (3 runs): [{'ready_ms': 555, 'dom_content_loaded_ms': 211, 'layout_shift': 0.004, 'transfer_bytes': 285692, 'requests': 13}, {'ready_ms': 552, 'dom_content_loaded_ms': 127, 'layout_shift': 0.004, 'transfer_bytes': 285692, 'requests': 13}, {'ready_ms': 571, 'dom_content_loaded_ms': 176, 'layout_shift': 0.004, 'transfer_bytes': 285692, 'requests': 13}]
+PASS 320px reflow, list keyboard access to research, a relation and its limitations
+PASS axe-core WCAG 2.0/2.1/2.2 A/AA tagged rules in both languages (list with relation details)
+PASS 200% base text size at 390, 768 and 1440px in Japanese and English
+PASS 120 topics at 390px, literal text, no horizontal overflow; search render median 2.3 ms
+PASS 120 topics at 1440px, literal text, no horizontal overflow; search render median 3.6 ms

@@ -1,0 +1,74 @@
+[
+  {
+    "dimension_id": "D01",
+    "name_en": "Representation",
+    "name_ja": "表現する知能",
+    "description_en": "Turn observations and experience into useful structures such as objects, relations and states.",
+    "description_ja": "観測や経験を、物体・関係・状態などの扱いやすい構造に変える。",
+    "color": "#77C6F7",
+    "display_order": 1
+  },
+  {
+    "dimension_id": "D02",
+    "name_en": "Prediction",
+    "name_ja": "予測する知能",
+    "description_en": "Estimate hidden content and future developments from observations or latent states.",
+    "description_ja": "見えない部分や未来の展開を、観測や潜在状態から見積もる。",
+    "color": "#64DBB3",
+    "display_order": 2
+  },
+  {
+    "dimension_id": "D03",
+    "name_en": "Agency",
+    "name_ja": "行動する知能",
+    "description_en": "Choose what to observe and do, and how to plan under goals and uncertainty.",
+    "description_ja": "目標や不確実性を考慮し、観測・行動・計画を選ぶ。",
+    "color": "#FFC47B",
+    "display_order": 3
+  },
+  {
+    "dimension_id": "D04",
+    "name_en": "Memory",
+    "name_ja": "記憶する知能",
+    "description_en": "Retain experience, recall it when useful and integrate it into knowledge.",
+    "description_ja": "経験を保持し、必要なときに取り出し、知識として統合する。",
+    "color": "#C5ADFF",
+    "display_order": 4
+  },
+  {
+    "dimension_id": "D05",
+    "name_en": "Reasoning & Integration",
+    "name_ja": "推論・統合する知能",
+    "description_en": "Integrate cues to form hypotheses or rules and use them to make judgments.",
+    "description_ja": "手がかりを統合して仮説や規則を作り、判断に使う。",
+    "color": "#F2A5C0",
+    "display_order": 5
+  },
+  {
+    "dimension_id": "D06",
+    "name_en": "Learning & Adaptation",
+    "name_ja": "学習・適応する知能",
+    "description_en": "Acquire and adjust skills as experience and environments change.",
+    "description_ja": "経験や環境の変化に応じて技能を獲得し、調整する。",
+    "color": "#B7D67A",
+    "display_order": 6
+  },
+  {
+    "dimension_id": "D07",
+    "name_en": "Embodiment",
+    "name_ja": "身体を持つ知能",
+    "description_en": "Study how bodies, environments and actions shape perception and control.",
+    "description_ja": "身体・環境・行動の相互作用が知覚や制御に与える影響を調べる。",
+    "color": "#F6A692",
+    "display_order": 7
+  },
+  {
+    "dimension_id": "D08",
+    "name_en": "Collective & Emergent Intelligence",
+    "name_ja": "集合・創発する知能",
+    "description_en": "Study how interactions among agents create group-level properties such as coordination and communication.",
+    "description_ja": "複数の主体の相互作用から、協調や通信などの集団特性が生まれる仕組みを調べる。",
+    "color": "#9EAFFF",
+    "display_order": 8
+  }
+]

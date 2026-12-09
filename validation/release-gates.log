@@ -1,0 +1,3 @@
+PASS GitHub Pages workflow YAML and static approval/test/upload conditions
+PASS local static HTTP: correct data bytes, Last-Modified, conditional GET 304
+PASS incomplete and non-HTTPS public metadata fail before building
